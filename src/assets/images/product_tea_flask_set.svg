@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F7FB"/>
+  <ellipse cx="200" cy="248" rx="135" ry="18" fill="#DCE4F0"/>
+  <!-- Insulated Cobalt Tea Flask -->
+  <rect x="92" y="88" width="92" height="148" rx="18" fill="#0A3D86"/>
+  <rect x="92" y="88" width="30" height="148" rx="14" fill="#134FA4" opacity="0.55"/>
+  <!-- Flask Lid & Spout -->
+  <path d="M104 68C104 62 112 58 138 58C164 58 172 62 172 68V88H104V68Z" fill="#1E293B"/>
+  <rect x="122" y="50" width="32" height="10" rx="5" fill="#94A3B8"/>
+  <path d="M184 106H202C207 106 211 110 211 115V175C211 180 207 184 202 184H184" stroke="#1E293B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M92 102L74 114L92 122Z" fill="#0A3D86"/>
+  <!-- Glass Infuser Teapot -->
+  <circle cx="268" cy="186" r="50" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <path d="M222 186C222 208 242 228 268 228C294 228 314 208 314 186H222Z" fill="#D97706" opacity="0.22"/>
+  <rect x="248" y="142" width="40" height="58" rx="8" fill="#E2E8F0" opacity="0.65" stroke="#94A3B8" stroke-width="2"/>
+  <ellipse cx="268" cy="136" rx="34" ry="8" fill="#0A3D86"/>
+  <circle cx="268" cy="126" r="7" fill="#C49A6C"/>
+  <path d="M316 170C330 170 336 180 336 192C336 204 328 212 315 212" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+</svg>

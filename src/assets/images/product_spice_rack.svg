@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F7FB"/>
+  <ellipse cx="200" cy="252" rx="135" ry="15" fill="#DCE4F0"/>
+  <!-- Two-Tier Wood & Metal Spice Rack -->
+  <rect x="76" y="70" width="10" height="174" rx="5" fill="#0A3D86"/>
+  <rect x="314" y="70" width="10" height="174" rx="5" fill="#0A3D86"/>
+  <rect x="72" y="148" width="256" height="10" rx="4" fill="#C49A6C"/>
+  <rect x="72" y="234" width="256" height="10" rx="4" fill="#C49A6C"/>
+  <!-- Top Row Glass Spice Jars -->
+  <g>
+    <rect x="100" y="92" width="44" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="106" y="108" width="32" height="34" rx="4" fill="#D97706" opacity="0.75"/>
+    <rect x="104" y="82" width="36" height="12" rx="4" fill="#C49A6C"/>
+
+    <rect x="156" y="92" width="44" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="162" y="106" width="32" height="36" rx="4" fill="#15803D" opacity="0.65"/>
+    <rect x="160" y="82" width="36" height="12" rx="4" fill="#C49A6C"/>
+
+    <rect x="212" y="92" width="44" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="218" y="110" width="32" height="32" rx="4" fill="#B91C1C" opacity="0.75"/>
+    <rect x="216" y="82" width="36" height="12" rx="4" fill="#C49A6C"/>
+
+    <rect x="268" y="92" width="34" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="273" y="112" width="24" height="30" rx="4" fill="#CA8A04" opacity="0.7"/>
+    <rect x="271" y="82" width="28" height="12" rx="4" fill="#C49A6C"/>
+  </g>
+  <!-- Bottom Row Tall Grain/Spice Jars -->
+  <g>
+    <rect x="98" y="176" width="52" height="58" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="104" y="192" width="40" height="36" rx="4" fill="#92400E" opacity="0.5"/>
+    <rect x="103" y="166" width="42" height="12" rx="4" fill="#0A3D86"/>
+
+    <rect x="174" y="176" width="52" height="58" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="180" y="190" width="40" height="38" rx="4" fill="#EAB308" opacity="0.55"/>
+    <rect x="179" y="166" width="42" height="12" rx="4" fill="#0A3D86"/>
+
+    <rect x="250" y="176" width="52" height="58" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <rect x="256" y="196" width="40" height="32" rx="4" fill="#0F766E" opacity="0.45"/>
+    <rect x="255" y="166" width="42" height="12" rx="4" fill="#0A3D86"/>
+  </g>
+</svg>

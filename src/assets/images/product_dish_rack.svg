@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F7FB"/>
+  <ellipse cx="200" cy="252" rx="145" ry="15" fill="#DCE4F0"/>
+  <!-- Drain Tray -->
+  <rect x="68" y="218" width="264" height="24" rx="10" fill="#0A3D86"/>
+  <rect x="76" y="212" width="248" height="10" rx="4" fill="#FFFFFF"/>
+  <!-- Frame Posts -->
+  <path d="M88 212V98C88 89 95 82 104 82H272C281 82 288 89 288 98V212" stroke="#1E293B" stroke-width="7" stroke-linecap="round"/>
+  <!-- Top Rack Plates -->
+  <circle cx="136" cy="112" r="24" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+  <circle cx="164" cy="112" r="24" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+  <circle cx="192" cy="112" r="24" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+  <circle cx="220" cy="112" r="24" fill="#FFFFFF" stroke="#0A3D86" stroke-width="3"/>
+  <rect x="88" y="132" width="200" height="7" rx="3.5" fill="#1E293B"/>
+  <!-- Bottom Rack Bowls & Cups -->
+  <path d="M110 182H172C170 198 158 206 141 206C124 206 112 198 110 182Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+  <rect x="192" y="172" width="30" height="34" rx="5" fill="#FFFFFF" stroke="#0A3D86" stroke-width="2.5"/>
+  <rect x="234" y="172" width="30" height="34" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5"/>
+  <!-- Side Utensil Caddy -->
+  <rect x="294" y="132" width="38" height="76" rx="10" fill="#0A3D86"/>
+  <rect x="304" y="102" width="6" height="34" rx="3" fill="#C49A6C"/>
+  <rect x="316" y="108" width="6" height="28" rx="3" fill="#CBD5E1"/>
+</svg>

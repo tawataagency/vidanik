@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F7FB"/>
+  <ellipse cx="200" cy="252" rx="140" ry="16" fill="#DCE4F0"/>
+  <!-- Bamboo Cutting Board -->
+  <rect x="148" y="68" width="160" height="176" rx="18" fill="#D4A373"/>
+  <rect x="156" y="76" width="144" height="160" rx="12" fill="#E2B887"/>
+  <circle cx="228" cy="92" r="7" fill="#F4F7FB"/>
+  <!-- Wooden Knife Block -->
+  <path d="M74 134L142 118L162 240H94L74 134Z" fill="#0A3D86"/>
+  <path d="M74 134L142 118L145 130L77 146Z" fill="#1E293B"/>
+  <!-- Chef Knife Handles -->
+  <rect x="86" y="74" width="12" height="52" rx="4" transform="rotate(-14 86 74)" fill="#C49A6C"/>
+  <rect x="108" y="64" width="12" height="56" rx="4" transform="rotate(-14 108 64)" fill="#1E293B"/>
+  <rect x="128" y="72" width="10" height="46" rx="4" transform="rotate(-14 128 72)" fill="#C49A6C"/>
+  <!-- Resting Prep Knife on Board -->
+  <path d="M188 188L278 138L286 154C268 176 232 192 194 198Z" fill="#CBD5E1" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="158" y="192" width="38" height="12" rx="5" transform="rotate(-18 158 192)" fill="#0F172A"/>
+</svg>

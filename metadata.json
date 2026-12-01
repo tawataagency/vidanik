@@ -1,0 +1,8 @@
+{
+  "name": "لوازم اشپزخانه نوروزی",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لوازم اشپزخانه نوروزی —لوازم اشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
